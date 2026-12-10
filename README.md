@@ -55,9 +55,3 @@ The robot uses an Arduino Uno as its main controller. When the flame sensor dete
 - Improved fire localization
 - Autonomous navigation
 - Multiple flame sensor integration
-
-
-
-📄 License
-
-This project is created for educational and learning purposes.
